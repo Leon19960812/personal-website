@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yuan Liang | Mechanics of Thin Structures</title>
+<title>Yuan Liang | Configuration-Dependent Loading</title>
 <meta name="description" content="Yuan Liang studies thin plates and membranes under configuration-dependent loading. Selected publications and an interactive liquid lens schematic.">
 <style>
 :root{color-scheme:light;--ink:#222321;--muted:#5c5d59;--line:#cecec7;--mono:"IBM Plex Mono",Consolas,monospace;--serif:"STIX Two Text",Georgia,serif;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#f7f7f3}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0}.wrap{width:min(1120px,90%);margin:auto}a{color:inherit;text-underline-offset:.24em}a:hover{color:#60615c}a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}.skip{position:absolute;top:-5rem;background:white;padding:1rem;z-index:5}.skip:focus{top:0}header,.band{background:#20211f;color:#f4f4ed}header .wrap,nav,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.3rem}header .wrap{padding:21px 0;border-bottom:1px solid #50514d}.brand,nav,.label,.ref,figcaption,summary,footer{font-family:var(--mono)}.brand{font-weight:bold;font-size:15px;text-decoration:none}.brand span{color:#b8bab3}nav{font-size:13px}nav a{text-decoration:none}header a:hover{color:#fff;text-decoration:underline}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3%;padding:66px 0 55px}.label,.ref,figcaption{font-size:12px;line-height:1.5}.label{letter-spacing:.11em;text-transform:uppercase;color:#c9cac3}h1,h2,h3{font-family:var(--serif);font-weight:400}h1{font-size:clamp(64px,8vw,108px);letter-spacing:-.068em;line-height:1;margin:18px 0 21px}.lead{font-size:clamp(17px,1.7vw,22px);line-height:1.5;max-width:33em;color:#dedfd8;margin:0}.degree{font:13px/1.6 var(--mono);color:#c1c2bb;margin:23px 0 0}figure{margin:0}svg{width:100%;display:block}figcaption{text-align:right;color:#bfc0ba;font-size:11px}.section{display:grid;grid-template-columns:23% 1fr;gap:5%;padding:50px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(29px,3vw,40px);letter-spacing:-.046em;margin:0;line-height:1.15}.ref{color:var(--muted)}article+article{border-top:1px solid var(--line);margin-top:26px;padding-top:26px}h3{font-size:clamp(23px,2.4vw,32px);line-height:1.18;letter-spacing:-.032em;margin:9px 0}h3 a{text-decoration:none}h3 a:hover{text-decoration:underline}.authors,.note,details p{font-size:15px;line-height:1.6;margin:9px 0}.note{color:var(--muted);max-width:70ch}.doi{font:12px/1.5 var(--mono);display:inline-block;margin-top:6px}details{border-top:1px solid var(--line);padding:14px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center}summary::-webkit-details-marker{display:none}summary:after{content:'+'}details[open] summary:after{content:'−'}.terminal{background:#272825;color:#e5e6df;padding:1px 18px;margin-top:12px}.terminal p{margin:12px 0}.terminal a:hover{color:white}footer .wrap{padding:24px 0 36px;font-size:12px;color:var(--muted)}@media(max-width:700px){.hero,.section{grid-template-columns:1fr}.hero{padding:40px 0 28px;gap:12px}.hero figure{width:min(100%,400px);justify-self:end}.section{gap:22px;padding:32px 0}header .wrap,nav{gap:12px}nav{font-size:12px}.brand{font-size:13px}}@media print{header,footer{display:none}.band{background:white;color:black}.hero{display:block}.hero figure{display:none}.hero p,.label{color:#444}.section{padding:20px 0}article{break-inside:avoid}}
@@ -11,11 +11,23 @@
 #controls label{display:block;font:13px var(--mono)}#curve{display:block;width:100%;margin:5px 0 0;height:28px;cursor:pointer;accent-color:#ebede4}#curve:focus-visible{outline:2px solid white}
 #lens figcaption{text-align:left;margin-top:13px;padding-top:10px;border-top:1px solid #52544c}
 .background{margin:0}.background dt{font:600 17px/1.45 Inter,Arial,sans-serif}.background dd{margin:4px 0 0;color:var(--muted);line-height:1.5}.background dd+dt{margin-top:17px;padding-top:17px;border-top:1px solid var(--line)}
+h1{font-size:clamp(38px,4.5vw,64px);letter-spacing:-.045em;line-height:1.02;overflow-wrap:break-word}h1 small{display:block;font:18px/1.7 var(--mono);color:#afe0dc;letter-spacing:0}#coupling,#lens{background:#292b28;color:#f4f4ed;border:1px solid #565852;padding:18px 22px;border-radius:6px;min-width:0}#coupling figcaption{text-align:left;margin-top:10px}#shape{width:100%;accent-color:#afe0dc;cursor:pointer}#shapeControls label{font:13px var(--mono)}.intro{font-size:19px;line-height:1.55;margin:0 0 20px;max-width:65ch}.law{font:24px var(--serif);border-left:3px solid #587e7f;padding-left:16px}#lens{max-width:540px}#coupling{width:100%}@media(max-width:700px){.hero figure{justify-self:start}}
 </style></head>
 <body id="top"><a class="skip" href="#publications">Skip to publications</a>
-<header><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true">&gt;_ </span>Yuan Liang</a><nav aria-label="Main navigation"><a href="#publications">Papers</a><a href="#research">Research</a><a href="#lens">Lens</a></nav></div></header>
-<main><div class="band"><div class="wrap hero"><div><div class="label">Mechanics of thin structures</div><h1>Yuan Liang</h1><p class="lead">I study how thin plates and membranes deform when their changing shape redistributes the load they carry.</p><p class="degree">Postdoctoral Researcher in Mechanics<br>Harbin Institute of Technology, Shenzhen</p></div>
-<figure id="lens" aria-labelledby="lens-title">
+<header><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true">&gt;_ </span>Yuan Liang</a><nav aria-label="Main navigation"><a href="#cdl">CDL</a><a href="#publications">Papers</a><a href="#lens">Lens</a></nav></div></header>
+<main><div class="band"><div class="wrap hero"><div><div class="label">Yuan Liang · Mechanics of thin structures</div><h1>Configuration-dependent loading <small>(CDL)</small></h1><p class="lead">When a liquid bends a plate, the new plate shape changes the liquid depth and the pressure acting on the plate. I study how this feedback sets the equilibrium shape of plates and tensioned films.</p><p class="degree">Postdoctoral Researcher in Mechanics<br>Harbin Institute of Technology, Shenzhen</p></div>
+<figure id="coupling"><div class="lens-top"><strong>Flexible base, fixed liquid volume</strong></div>
+<svg viewBox="0 0 430 215" aria-labelledby="tankTitle" role="img"><title id="tankTitle">Hydrostatic pressure increases with the depth below the free surface</title>
+<path id="water" d="M40 54H390V130H40Z" fill="#45585a"/><path d="M40 25V130 M390 25V130" stroke="#babdb5" stroke-width="3"/><path id="level" d="M40 54H390" stroke="#9fe1dd" stroke-width="2"/><text id="levelText" y="47" x="48" fill="#bce6e3" font-size="13">Free surface</text>
+<path d="M40 130H390" stroke="#b0b4ae" stroke-dasharray="4 5"/><path id="base" d="M40 130H390" fill="none" stroke="#fafaf4" stroke-width="3"/>
+<g id="pressure" fill="none" stroke="#f4d6a7" stroke-width="2"></g></svg>
+<div id="shapeControls" hidden><label for="shape">Centre deflection</label><input id="shape" type="range" min="0" max="100" value="55"><div class="ends"><span>Flat</span><span>Deflected</span></div></div>
+<figcaption>Arrow lengths show local gauge pressure. The slider prescribes a trial shape to illustrate the loading law.</figcaption></figure></div></div>
+<div class="wrap"><section class="section" id="cdl"><h2>How the loading changes</h2><div><p class="intro">Push down the centre of a flexible tank floor and the same liquid occupies a deeper basin. Its free surface falls. Pressure rises at the centre and falls near the supported edges.</p><p class="law"><i>p</i> = ρ<i>g</i> × local liquid depth</p><p class="note">At equilibrium, the pressure distribution must produce the very shape used to calculate it. My work first solved this coupled problem for bending plates, then extended it to films that resist deformation through both bending and tension.</p></div></section><section class="section" id="publications"><h2>Selected publications</h2><div>
+
+<article><div class="ref">International Journal of Engineering Science · 2026 · Vol. 224 · 104537</div><h3><a href="https://doi.org/10.1016/j.ijengsci.2026.104537">Deformation of elastic plates under configuration-dependent loading</a></h3><p class="authors"><strong>Yuan Liang</strong>, Rongjiang Li, Hiroatsu Fukuda, Weijun Gao</p><p class="note">Closed-form solutions for a bending plate connect its deflection to the extent of the wetted region under a fixed liquid volume.</p><a class="doi" href="https://doi.org/10.1016/j.ijengsci.2026.104537">10.1016/j.ijengsci.2026.104537 ↗</a></article><article><div class="ref">Journal of Applied Mechanics · 2026 · e70000</div><h3><a href="https://doi.org/10.1002/joam.70000">A Unified Model of Tensioned Films Under Hydrostatic Configuration-Dependent Loading: Application to Tunable Liquid Lenses</a></h3>
+<p class="authors"><strong>Yuan Liang</strong>, Rongjiang Li, Weiting Chen, Hiroatsu Fukuda, Weijun Gao</p><p class="note">Adding pretension connects the plate and membrane limits. In a liquid lens, changing film tension changes the equilibrium curvature and hence the focal length.</p><a class="doi" href="https://doi.org/10.1002/joam.70000">10.1002/joam.70000 ↗</a></article></div></section>
+<section class="section" id="application"><h2>A liquid lens</h2><div><p class="intro">The film is also an optical surface. Once its equilibrium shape is known, its curvature determines where incoming rays focus.</p><figure id="lens" aria-labelledby="lens-title">
 <div class="lens-top"><span id="lens-title">Tunable liquid lens</span><span>Ray diagram</span></div>
 <svg viewBox="0 0 440 180" role="img" aria-labelledby="diagram-title"><title id="diagram-title">Parallel rays converge after traversing a curved liquid lens</title>
 <path d="M15 90H425" stroke="#83857d" stroke-dasharray="4 5"/>
@@ -24,19 +36,38 @@
 <g id="focus" transform="translate(310,90)"><circle r="4" fill="#f4f4ed"/><text y="23" text-anchor="middle" fill="#e1e3da" font-family="monospace" font-size="13">Focus</text></g>
 </svg>
 <div id="controls" hidden><label for="curve">Film curvature</label><input id="curve" type="range" min="0" max="100" value="50" aria-describedby="lens-caption"><div class="ends"><span>Flatter</span><span>More curved</span></div></div>
-<figcaption id="lens-caption">Paraxial schematic · dimensions exaggerated</figcaption></figure></div></div>
-<div class="wrap"><section class="section" id="publications"><h2>Selected publications</h2><div>
-<article><div class="ref">Journal of Applied Mechanics · 2026 · e70000</div><h3><a href="https://doi.org/10.1002/joam.70000">A Unified Model of Tensioned Films Under Hydrostatic Configuration-Dependent Loading: Application to Tunable Liquid Lenses</a></h3>
-<p class="authors"><strong>Yuan Liang</strong>, Rongjiang Li, Weiting Chen, Hiroatsu Fukuda, Weijun Gao</p><p class="note">The model combines bending and pretension to predict how a liquid lens changes focal length when its film is stretched.</p><a class="doi" href="https://doi.org/10.1002/joam.70000">10.1002/joam.70000 ↗</a></article>
-<article><div class="ref">International Journal of Engineering Science · 2026 · Vol. 224 · 104537</div><h3><a href="https://doi.org/10.1016/j.ijengsci.2026.104537">Deformation of elastic plates under configuration-dependent loading</a></h3><p class="authors"><strong>Yuan Liang</strong>, Rongjiang Li, Hiroatsu Fukuda, Weijun Gao</p><p class="note">As a plate bends under the weight of liquid, the liquid redistributes. This study solves for the plate shape and the resulting pressure together.</p><a class="doi" href="https://doi.org/10.1016/j.ijengsci.2026.104537">10.1016/j.ijengsci.2026.104537 ↗</a></article></div></section>
-<section class="section" id="background" aria-labelledby="background-heading"><h2 id="background-heading">Academic background</h2><dl class="background">
+<figcaption id="lens-caption">Paraxial schematic · dimensions exaggerated</figcaption></figure></div></section><section class="section" id="background" aria-labelledby="background-heading"><h2 id="background-heading">Academic background</h2><dl class="background">
 <dt>Postdoctoral Researcher in Mechanics</dt><dd>Harbin Institute of Technology, Shenzhen</dd>
 <dt>PhD in Architecture</dt><dd>The University of Kitakyushu</dd>
 <dt>Bachelor of Engineering in Civil Engineering</dt><dd>Chongqing University</dd>
 </dl></section>
-<section class="section" id="research"><h2>Research</h2><div><details open><summary>Configuration-dependent loading</summary><div class="terminal"><p>My doctoral work at the University of Kitakyushu focused on hydrostatic configuration-dependent loading (CDL). In a partly filled vessel with a flexible base, the volume of liquid constrains both the pressure distribution and the shape of the base. I use plate and membrane models to study that coupling.</p></div></details><details><summary>Stability and structural optimization</summary><div class="terminal"><p>My broader interests include the stability of thin structures and how the geometry and connectivity of a truss affect its mechanical response.</p></div></details></div></section>
+<section class="section" id="research"><h2>Research</h2><div><details><summary>Stability and structural optimization</summary><div class="terminal"><p>My broader interests include the stability of thin structures and how the geometry and connectivity of a truss affect its mechanical response.</p></div></details></div></section>
 </div></main>
 <footer><div class="wrap"><span>Yuan Liang</span><a href="#top">Back to top ↑</a></div></footer><script>
+const shape = document.getElementById('shape');
+function drawTank() {
+  const sag = 42 * Number(shape.value) / 100;
+  // The mean of (1-u²)² on [-1,1] is 8/15.
+  const level = 54 + sag * 8 / 15;
+  const floor = u => 130 + sag * (1 - u * u) ** 2;
+  const points = Array.from({length:101}, (_, i) => (40 + 3.5*i) + ' ' + floor(i/50-1)).join(' L');
+  document.getElementById('water').setAttribute('d', 'M'+points+' L390 '+level+' H40 Z');
+  document.getElementById('base').setAttribute('d', 'M'+points);
+  document.getElementById('level').setAttribute('d', 'M40 '+level+' H390');
+  document.getElementById('levelText').setAttribute('y', level-7);
+  const arrows = [];
+  for (let i=-3; i<=3; i++) {
+    const u=i/3, x=215+172*u, v=(x-215)/175, y=floor(v);
+    const slope=-4*sag*v*(1-v*v)/175;
+    const length=(y-level)*0.35;
+    const angle=Math.atan(slope)*180/Math.PI;
+    arrows.push('<path transform="translate('+x+' '+y+') rotate('+angle+')" d="M0 2V'+length+' m-3 -5 l3 5 3 -5"/>');
+  }
+  document.getElementById('pressure').innerHTML=arrows.join('');
+}
+shape.addEventListener('input', drawTank);
+drawTank();
+document.getElementById('shapeControls').hidden=false;
 const control = document.getElementById('curve');
 const surface = document.getElementById('surface');
 const rays = document.getElementById('rays');
